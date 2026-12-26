@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Taha 👋
 
-<!--
-**Tasmadi/Tasmadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Sc. Computer Engineering student at **Sharif University of Technology**.
 
-Here are some ideas to get you started:
+## 🔎 Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Artificial Intelligence · Machine Learning · Computer Networks · Software Development
+
+## 🎓 Teaching
+
+Teaching Assistant at Sharif University of Technology: Linear Algebra and English for Computer Engineering.
+
+## 💻 Selected project
+
+| Project | What I built |
+| --- | --- |
+| [TV Time](https://github.com/Tasmadi/tv-time) | A Flutter app for discovering and tracking movies and TV series, with watchlists, episode progress, ratings, reviews, and personal collections. |
+
+## 🛠️ Languages & tools
+
+**Languages:** Python · Java · C · Dart  
+**Tools:** Git · Docker · Flutter · SQLite
+
+## 📫 Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/taha-samadi-bbb1ba32b/)
